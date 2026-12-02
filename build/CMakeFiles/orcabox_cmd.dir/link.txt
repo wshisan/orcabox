@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborcabox_cmd.a CMakeFiles/orcabox_cmd.dir/src/cmd/CommandShell.cpp.o CMakeFiles/orcabox_cmd.dir/src/cmd/CmdServer.cpp.o
+/usr/bin/ranlib liborcabox_cmd.a

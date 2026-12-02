@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborcabox_net.a CMakeFiles/orcabox_net.dir/src/net/Socket.cpp.o
+/usr/bin/ranlib liborcabox_net.a

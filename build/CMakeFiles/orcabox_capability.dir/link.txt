@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborcabox_capability.a CMakeFiles/orcabox_capability.dir/src/capability/Capability.cpp.o
+/usr/bin/ranlib liborcabox_capability.a

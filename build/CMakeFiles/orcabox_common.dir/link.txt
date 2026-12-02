@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborcabox_common.a CMakeFiles/orcabox_common.dir/src/common/Logger.cpp.o
+/usr/bin/ranlib liborcabox_common.a

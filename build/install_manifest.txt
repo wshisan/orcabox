@@ -1,0 +1,16 @@
+/www/home/work/orcabox/public/bin/orcabox
+/www/home/work/orcabox/public/bin/orcabox_cli
+/www/home/work/orcabox/public/lib/liborcabox_common.a
+/www/home/work/orcabox/public/lib/liborcabox_cmd.a
+/www/home/work/orcabox/public/lib/liborcabox_net.a
+/www/home/work/orcabox/public/lib/liborcabox_capability.a
+/www/home/work/orcabox/public/include/orcabox/common/Logger.h
+/www/home/work/orcabox/public/include/orcabox/common/ErrorCode.h
+/www/home/work/orcabox/public/include/orcabox/capability/Capability.h
+/www/home/work/orcabox/public/include/orcabox/net/Socket.h
+/www/home/work/orcabox/public/include/orcabox/cmd/CmdServer.h
+/www/home/work/orcabox/public/include/orcabox/cmd/CommandShell.h
+/www/home/work/orcabox/public/./README.md
+/www/home/work/orcabox/public/./run.sh
+/www/home/work/orcabox/public/./autobuild.sh
+/www/home/work/orcabox/public/./cli_env.sh

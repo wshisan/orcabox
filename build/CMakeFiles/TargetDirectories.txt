@@ -1,0 +1,13 @@
+/www/home/work/orcabox/build/CMakeFiles/orcabox_common.dir
+/www/home/work/orcabox/build/CMakeFiles/orcabox_net.dir
+/www/home/work/orcabox/build/CMakeFiles/orcabox_cmd.dir
+/www/home/work/orcabox/build/CMakeFiles/orcabox_capability.dir
+/www/home/work/orcabox/build/CMakeFiles/orcabox.dir
+/www/home/work/orcabox/build/CMakeFiles/orcabox_cli.dir
+/www/home/work/orcabox/build/CMakeFiles/test.dir
+/www/home/work/orcabox/build/CMakeFiles/edit_cache.dir
+/www/home/work/orcabox/build/CMakeFiles/rebuild_cache.dir
+/www/home/work/orcabox/build/CMakeFiles/list_install_components.dir
+/www/home/work/orcabox/build/CMakeFiles/install.dir
+/www/home/work/orcabox/build/CMakeFiles/install/local.dir
+/www/home/work/orcabox/build/CMakeFiles/install/strip.dir

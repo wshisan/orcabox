@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/orcabox_cli.dir/src/cmd/CmdClient.cpp.o -o orcabox_cli  liborcabox_common.a liborcabox_net.a liborcabox_common.a 
